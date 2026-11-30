@@ -76,9 +76,9 @@ The complete score is the victim's term plus the group's term. Example — murde
   - ≥ 0.90  Life/Death
 
 - `sign(ΔOS(e))` - A function that returns -1 for negative changes, 0 for no change, and 1 for positive changes.
-- `VSA(e)` - Value of Self-Awareness of entity (e), measured as a multiplier from 0 to 1. Linear scale mapping:
+- `VSA(e)` - Value of Self-Awareness of entity (e), measured as a multiplier from 0 to 1. Latent values have no lower limit and are written as powers of ten, such as 10⁻⁴ or 10⁻⁹. Linear scale mapping:
 
-  - ≥ 0.0001  Latent
+  - \> 0      Latent
   - ≥ 0.01    Instinctual
   - ≥ 0.1     Sentient
   - ≥ 0.3     Conscious
